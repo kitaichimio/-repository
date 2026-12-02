@@ -1,4 +1,4 @@
-# -repository
+# -repository 勉強会を始めましょう。main_1.pyを乗せました
 # main_1.py
 
 from discount import calculate_discount

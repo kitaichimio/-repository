@@ -1,28 +1,12 @@
-# -repository 勉強会を始めましょう。main_1.pyを乗せました
-# main_1.py
+# subtotale.py
 
-from discount import calculate_discount
-from shipping import calculate_shipping
-from subtotal import calculate_subtotal
+def calculate_subtotal(unit_price: int, quantity: int) -> int:
+    """単価（円）と数量を受け取り、小計（円）を返す。"""
+    if quantity == 0:
+        return 0
 
-
-def main() -> None:
-    unit_price = 1_250
-    quantity = 4
-    is_member = True
-    region = "遠方"
-
-    subtotal = calculate_subtotal(unit_price, quantity)
-    discount = calculate_discount(subtotal, is_member)
-    discounted_amount = subtotal - discount
-    shipping = calculate_shipping(discounted_amount, region)
-
-    print(f"小計: {subtotal:,} 円")
-    print(f"割引額: {discount:,} 円")
-    print(f"割引後の商品代金: {discounted_amount:,} 円")
-    print(f"送料: {shipping:,} 円")
-    print(f"合計: {discounted_amount + shipping:,} 円")
-
-
-if __name__ == "__main__":
-    main()
+    # ===== ここから編集 =====
+    # TODO: 数量が1以上の場合の小計を返す。
+    # 実装するときは、次の raise NotImplementedError の行を削除する。
+    raise NotImplementedError("小計を実装してください")
+    # ===== ここまで編集 =====

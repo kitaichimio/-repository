@@ -7,6 +7,8 @@ def calculate_subtotal(unit_price: int, quantity: int) -> int:
     # TODO: 数量が1以上の場合の小計を返す。
     # 実装するときは、次の raise NotImplementedError の行を削除する。
     def calculate_subtotal(unit_price: int, quantity: int):
+        if quantity == 0:
+            return 0
         subtotal = unit_price * quantity
         return subtotal
     # VScodeで変更した

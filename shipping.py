@@ -6,5 +6,9 @@ def calculate_shipping(amount: int, region: str) -> int:
     # ===== ここから編集 =====
     # TODO: 送料無料の対象外の場合は、配送地域に応じた送料を返す。
     # 実装するときは、次の raise NotImplementedError の行を削除する。
-    raise NotImplementedError("地域別の送料を実装してください")
+    else:
+        if region == "通常":
+            return 500
+        elif region == "遠方":
+            return 1000
     # ===== ここまで編集 =====
